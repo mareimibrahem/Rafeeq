@@ -7,7 +7,8 @@
 ### _Your Companion Through Every Chapter_
 ### رفيق معاك في كل خطوة
 
-<img width="2256" height="1504" alt="Gemini_Generated_Image_e6fsqfe6fsqfe6fs" src="https://github.com/user-attachments/assets/0ffc1a3e-1a1e-490d-ba4d-5dde9bc4b09d" />
+<img width="2256" height="894" alt="777" src="https://github.com/user-attachments/assets/46bd581b-5951-4e6c-bda8-10d06fb0825b" />
+
 </div>
 
 <p align="center">
