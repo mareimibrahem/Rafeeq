@@ -1,12 +1,13 @@
 <div align="center">
 
 
-<img width="2256" height="1504" alt="Gemini_Generated_Image_e6fsqfe6fsqfe6fs" src="https://github.com/user-attachments/assets/0ffc1a3e-1a1e-490d-ba4d-5dde9bc4b09d" />
+
 
 # Rafeeq | رفيق
 ### _Your Companion Through Every Chapter_
 ### رفيق معاك في كل خطوة
 
+<img width="2256" height="1504" alt="Gemini_Generated_Image_e6fsqfe6fsqfe6fs" src="https://github.com/user-attachments/assets/0ffc1a3e-1a1e-490d-ba4d-5dde9bc4b09d" />
 </div>
 
 <p align="center">
@@ -104,7 +105,14 @@ The project focuses on building a complete digital marketing strategy that commu
 <img width="2752" height="1536" alt="Gemini_Generated_Image_as32njas32njas32" src="https://github.com/user-attachments/assets/bb48f45a-36b1-4b43-8b54-16453380660f" />
 
 https://github.com/user-attachments/assets/7cbbe000-1d6e-469e-8896-df241ba09f03
-https://github.com/user-attachments/assets/8195083a-ea54-40b6-b5d1-7204a66bf83e https://github.com/user-attachments/assets/0bc17b5a-0434-41e0-be8f-822db7ac242c
+
+https://github.com/user-attachments/assets/8195083a-ea54-40b6-b5d1-7204a66bf83e 
+
+
+https://github.com/user-attachments/assets/dc58d6a1-2658-4965-b48a-d006e266d2a3
+
+
+https://github.com/user-attachments/assets/0bc17b5a-0434-41e0-be8f-822db7ac242c
 
 
 
