@@ -1,44 +1,17 @@
 <div align="center">
 
-<img src="assets/rafeeq-logo.jpg" alt="Rafeeq Logo" width="320"/>
 
-# Rafeeq (رفيق) – Digital Marketing Project
+<img width="2256" height="1504" alt="Gemini_Generated_Image_e6fsqfe6fsqfe6fs" src="https://github.com/user-attachments/assets/0ffc1a3e-1a1e-490d-ba4d-5dde9bc4b09d" />
 
+# Rafeeq | رفيق
+### _Your Companion Through Every Chapter_
 ### رفيق معاك في كل خطوة
-*Your Companion Through Every Chapter*
 
 </div>
 
-<!-- غيّري الصورة دي بصورة الغلاف بتاعتك -->
 <p align="center">
-  <img src="assets/cover.jpg" alt="Rafeeq Cover" width="100%"/>
+
 </p>
-
----
-
-## 📌 Table of Contents
-
-1. [About the Project](#-about-the-project)
-2. [Official Links](#-official-links)
-3. [Gallery](#-gallery)
-4. [Team & Roles](#-team--roles)
-5. [Weekly Plan](#-weekly-plan)
-6. [Tools Used](#-tools-used)
-7. [Open Items](#-open-items)
-
----
-
-## 📖 About the Project
-
-Rafeeq is a bag brand that blends style, practicality, and functionality to meet the needs of people in their everyday lives.
-
-This digital marketing project aims to build a strong digital presence for Rafeeq, communicate the brand's identity, and create a meaningful connection with its target audience.
-
-> **One Strategy. Five Perspectives. A Complete Digital Marketing Plan.**
-
-- **Brand story:** Rafeeq is more than just a bag; it is a companion that accompanies people through their everyday journeys, from university and work to outings and travel.
-- **Category:** premium everyday backpacks, unisex (a women's line and a men's line).
-- **USP:** "Rafeeq: created to be your daily companion – elegant, eye-catching, and practical, living with you every step of the way."
 
 ---
 
@@ -57,35 +30,134 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 ---
 
+## 👥 Team Members
+
+**Team Leader:** [Maryam Ibrahem Hanfy Ibrahem]
+[Ibrahem Mohamed Ibrahem Farag]
+[Loay Osama Ahmed Mahmoud]
+[Esraa Abdelkarim Awad Abdelkarim]
+[Hager Hesham Abd elasiz Mohamed]
+
+| Member | Role |
+| --- | --- |
+| **Ibrahem** | Brand Strategy & Market Lead |
+| **Esraa** | Audience & Competitor Lead |
+| **Maryam** | Content & Social Planner |
+| **Loay** | Creative & Community Lead |
+| **Hager** | Paid Media & KPI Analyst |
+
+> One Strategy. Five Perspectives. A Complete Digital Marketing Plan.
+
+---
+
+## 👨‍🏫 Instructor
+
+**[Dr.Sameh Ibrahem]**
+
+---
+
+## 📌 Project Overview
+
+Rafeeq is a bags brand built around a simple idea: a bag is more than an accessory — it becomes a companion throughout life's different stages.
+
+From university and the first job to travel, special occasions, and everyday life, Rafeeq is designed to be there through every chapter of the journey.
+
+The project focuses on building a complete digital marketing strategy that communicates this emotional connection while positioning Rafeeq as a reliable and relevant companion for every stage of life.
+
+- **Brand story:** Rafeeq is more than just a bag; it is a companion that accompanies people through their everyday journeys, from university and work to outings and travel.
+- **Category:** premium everyday backpacks, unisex (a women's line and a men's line).
+- **USP:** "Rafeeq: created to be your daily companion – elegant, eye-catching, and practical, living with you every step of the way."
+
+---
+
+## 🎯 Project Objectives
+
+- Establish Rafeeq as a recognizable bags brand with a strong emotional identity.
+- Communicate the idea of Rafeeq as a companion through different life stages.
+- Build a digital presence that connects with the target audience through relatable storytelling.
+- Develop creative campaigns that increase brand awareness, engagement, and conversions.
+
+---
+
+## 📂 Project Scope
+
+| Scope | Covered by |
+| --- | --- |
+| Brand & Digital Marketing Strategy | The whole team |
+| Market & Competitor Research | Ibrahem, Esraa |
+| Target Audience & Buyer Personas | Esraa |
+| Brand Positioning & USP | Maryam |
+| Social Media Strategy | Maryam |
+| Content Strategy & Content Calendar | Maryam |
+| Creative Campaign Concept | Loay |
+| Paid Advertising Strategy | Hager |
+| KPIs & Performance Measurement | Hager |
+
+> **Final Deliverable:** A complete digital marketing strategy and creative campaign for Rafeeq, positioning the brand as a companion that stays with customers through every stage of their lives.
+
+---
+
 ## 🖼️ Gallery
+  
+<img width="1214" height="1296" alt="WhatsApp Image 2026-11-26 at 4 28 48 PM" src="https://github.com/user-attachments/assets/b63349d9-9ce0-4677-87af-8bd44c30acb4" />
+<img width="1856" height="2304" alt="Gemini_Generated_Image_uskekzuskekzuske" src="https://github.com/user-attachments/assets/98eeb950-e54a-4655-a482-cbf1e0697aa1" />
+<img width="2752" height="1536" alt="Gemini_Generated_Image_as32njas32njas32" src="https://github.com/user-attachments/assets/bb48f45a-36b1-4b43-8b54-16453380660f" />
 
-<!-- حطي صور الشنط والتصميمات في فولدر assets وغيّري أسماء الملفات -->
+https://github.com/user-attachments/assets/7cbbe000-1d6e-469e-8896-df241ba09f03
+https://github.com/user-attachments/assets/8195083a-ea54-40b6-b5d1-7204a66bf83e https://github.com/user-attachments/assets/0bc17b5a-0434-41e0-be8f-822db7ac242c
 
-<p align="center">
-  <img src="assets/image-1.jpg" width="30%" alt="Rafeeq bag"/>
-  <img src="assets/image-2.jpg" width="30%" alt="Rafeeq design"/>
-  <img src="assets/image-3.jpg" width="30%" alt="Rafeeq campaign"/>
-</p>
 
-<p align="center">
-  <img src="assets/image-4.jpg" width="30%" alt="Rafeeq social post"/>
-  <img src="assets/image-5.jpg" width="30%" alt="Rafeeq reel"/>
-  <img src="assets/image-6.jpg" width="30%" alt="Rafeeq packaging"/>
+
+
 </p>
 
 ---
 
-## 👥 Team & Roles
+## 📅 Project Plan (5 Weeks)
 
-| Member | Role | Key Topics |
-| --- | --- | --- |
-| **Ibrahem** | Brand Strategy & Market Lead | Brand Story & Identity · Market Overview · Problem & Opportunity |
-| **Esraa** | Audience & Competitor Lead | Target Audience · Customer Journey · Competitor Analysis · SWOT Analysis |
-| **Maryam** | Content & Social Planner | Brand Positioning · Content Strategy · Platforms & Calendar |
-| **Loay** | Creative & Community Lead | Visual Identity · Design Samples · Reels & Video Ideas · Captions & Copywriting |
-| **Hager** | Paid Media & KPI Analyst | Meta Ads Strategy · Targeting & Budget · KPIs & Results |
+### 🗓️ Week 1 — Research & Discovery
+
+- **Market research:** Egypt's bags market is about $1.265B (2025) → $1.866B (2031); backpacks are the most direct opportunity; online share of bags is 5–10% (2025) → 10–15% (2026); cart abandonment is 87.5–88%.
+- **Competitor analysis:** 7 brands reviewed – Naseg, Rahala, Trix Egy, Bange Egypt, Active Abu Alaa, Mintra, Hexa Sportswear. The strongest three are Naseg, Rahala, and Trix Egy.
+- **Target audience research:** men and women, Cairo and Giza, middle to upper-middle income.
+- **Buyer personas:** Sara, Omar, Sama, Youssef.
+- **Customer journey research:** Awareness → Consideration → Purchase → Experience → Loyalty.
+
+### 🗓️ Week 2 — Brand & Strategy
+
+- **Brand positioning:** quality + modern elegance, a perfect blend of form and substance.
+- **USP:** "Rafeeq: created to be your daily companion – elegant, eye-catching, and practical, living with you every step of the way."
+- **Brand personality:** The Companion · Stylish & Reliable.
+- **Marketing objectives:** Awareness, Identity, Reach, Engagement, Trust, Conversion, Loyalty.
+- **Digital marketing strategy:** Awareness → Engagement → Conversions funnel, with SMART goals for the first 3 months.
+
+### 🗓️ Week 3 — The Creative Idea
+
+- **Big campaign idea:** "Your Companion Through Every Chapter" – رفيق معاك في كل خطوة.
+- **Creative direction:** earthy luxury / retro; logo of a backpack with an R and a bird in flight; petrol/teal, saddle brown, golden ochre, and cream.
+- **Storytelling strategy:** four Reels concepts – every chapter of the day, Egypt's landmarks, a journey from 1880 to today, and every detail tells a story.
+- **Social media strategy:** Instagram, Facebook, TikTok (primary); YouTube, Pinterest (secondary); LinkedIn for professional personas.
+- **Content calendar:** Month 1 Awareness → Month 2 Engagement → Month 3 Conversion & Loyalty.
+
+### 🗓️ Week 4 — Campaign Execution
+
+- **Social media content creation:** content published on Facebook, Instagram, TikTok, YouTube, and LinkedIn.
+- **Campaign creatives:** posts, Reels, and videos (some produced with AI tools).
+- **Paid advertising:** Campaign 1 – Post Engagement (20–24 Nov 2026), Campaign 2 – Profile & Page Visits (24–26 Nov 2026).
+- **Email marketing:** "Rafeeq knocks on the door of collaboration with you", sent to store owners.
+- **Website / landing page:** [Rafeeq Website](https://sites.google.com/view/rafeeq-bags-eg-com).
+
+### 🗓️ Week 5 — Analysis & Presentation
+
+- **KPI measurement:** engagement, reach, profile visits, followers, and cost per result.
+- **Campaign analysis:** Campaign 1 hit the engagement goal at a low cost, but its audience was far from Rafeeq's. Campaign 2 reached the target audience.
+- **Final report:** results and recommendations (below).
+- **Final presentation:** [Canva presentation](https://canva.link/9tan485suy4esbl).
+- **Project documentation:** this repository.
 
 ---
+
+## 🧩 Team Roles in Detail
 
 ### 1️⃣ Ibrahem – Brand Strategy & Market Lead
 
@@ -93,24 +165,22 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 **Market overview**
 
-- Egypt's bags and luggage market is large and growing.
-- Luggage & Bags Retail: about **$1.265B in 2025**, expected to reach **$1.866B by 2031** (CAGR about 6.69%).
+- Egypt's bags and luggage market is large and growing: about **$1.265B in 2025**, expected to reach **$1.866B by 2031** (CAGR about 6.69%).
 - Another estimate: about $1.2B, driven by travel, tourism, demand for durable products, and e-commerce. A narrower definition gives $300.3M in 2025.
 - Demand keeps growing with e-commerce, travel, study, work, and the search for style + functionality.
 
 **Most demanded bags**
 
-- Backpacks are the most direct opportunity (3,000+ backpack results on Noon Egypt).
+- Backpacks are the most direct opportunity (3,000+ results on Noon Egypt).
 - Top sellers: casual, laptop, waterproof, multi-compartment, and travel/business backpacks.
 - Examples: a multi-compartment backpack at about 520 EGP; laptop/travel backpacks at 1,500–2,000+ EGP.
 - Rafeeq needs a clear space in the premium everyday backpack, not every category.
 
 **Online buying behavior**
 
-- Online share of Bags & Accessories: about 5–10% in 2025, expected to reach 10–15% in 2026. Fashion e-commerce: $820M, expected to reach $1.702B by 2032.
+- Fashion e-commerce: $820M, expected to reach $1.702B by 2032.
 - Customers compare prices, rely on reviews and social proof, judge by photos and videos, and check functionality.
 - Cash-on-delivery and easy returns still matter; TikTok/Instagram drive discovery and purchase.
-- Cart abandonment is very high (87.5–88% in 2025).
 
 **Lifestyle & fashion trends**
 
@@ -129,10 +199,7 @@ This digital marketing project aims to build a strong digital presence for Rafee
 | **Market gap** | A stylish, durable, organized, unisex everyday backpack between cheap generic bags (300–700 EGP) and expensive international brands (1,000–3,000+ EGP). |
 | **Opportunity** | A local brand that builds brand value, not just product value; local sourcing is increasingly important. |
 | **Position** | "RAFEEQ creates premium everyday backpacks designed to stay with you through every part of your day." |
-| **USP pillars** | Function (organized compartments) · Style (premium, timeless) · Identity (unisex) · Emotional Value (a companion) |
-
----
-
+| **USP pillars**
 ### 2️⃣ Esraa – Audience & Competitor Lead
 
 **Questions answered:** Who are we targeting? What do they need? Who are our competitors?
@@ -151,15 +218,12 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 - **Where they buy:** brand websites, Instagram & Facebook pages, e-commerce platforms, physical stores.
 - **How they discover brands:** social media, paid ads, TikTok, influencers, friends' recommendations, online search.
-- **Platforms:** Instagram, Facebook, TikTok (primary); YouTube, Pinterest (secondary).
 - **Purchase drivers:** quality & material, design, price, durability, functionality, comfort, reviews, photos & videos, offers, return policy.
 
 **Buyer personas**
 
 | Persona | Role | Goal | Pain point | Needs | Objections | Platforms |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Sara, 24** | Fresh graduate | One bag for work, outings, and short trips | – | – | – | – |
-| **Omar, 27** | Employee | A practical backpack with a premium look | – | – | – | – |
 | **Sama, 18** | University student (F) | A useful, chic bag that goes with her outfit | Hard to find a good-looking bag that fits everything | Style, organization, comfort, good price | Price, material, space, organization | Instagram, TikTok, Facebook |
 | **Youssef, 25** | Junior accountant (M) | A professional, chic bag that also works daily | Formal bags don't suit every day; casual bags don't suit work | Professional, functional, durable | Comfort, leather quality, price | Facebook, Instagram, LinkedIn |
 
@@ -208,12 +272,10 @@ This digital marketing project aims to build a strong digital presence for Rafee
 - **Core value:** quality + modern elegance, a perfect blend of form and substance.
 - **Identity:** Rafeeq is not just an accessory; it's the "Companion" for work, outings, and the whole day.
 - **Slogan:** "رفيق معاك في كل خطوة".
-- **USP:** "Rafeeq: created to be your daily companion – elegant, eye-catching, and practical, living with you every step of the way."
 - **Problem solved:** ends the choice between a stylish bag with weak materials and a durable bag with a traditional look.
 
 **Brand personality**
 
-- **Dimensions:** The Companion (the supportive, friendly friend) · Stylish & Reliable (modern, elegant, practical).
 - **The Companion:** close, warm, positive, shares the details of your day from morning to night.
 - **Stylish & Reliable:** eye-catching elegance with sturdiness for tough daily use, precise details, excellent finishing.
 
@@ -228,7 +290,6 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 - **Primary:** Instagram, Facebook, TikTok. **Secondary:** YouTube, Pinterest. **LinkedIn:** professional personas.
 - **Formats:** Reels & TikTok, Stories (polls, questions), highlights (dimensions, materials, reviews), direct messages.
-- **Discovery:** social content, paid ads, influencers, friends, online search.
 - **Sales channels:** website/online store, Instagram & Facebook pages, e-commerce platforms.
 
 **Content calendar (3 months)**
@@ -260,13 +321,11 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 - **To watch:** the bird and thin diacritics get lost at small sizes, so use a simplified version for profile pictures. Use teal on light backgrounds for better contrast.
 
-**Design samples:** "Images & Ideas" – see the presentation.
-
 **Reels & video concepts**
 
 | Concept | Idea |
 | --- | --- |
-| **كل مرحلة في حياتنا بتبدأ بخطوة** | The cream backpack follows every chapter of her day: school gate, university arch, office entrance, café with laptop. Covers university, work, and short trips, in warm golden light that fits the brown & cream identity. |
+| **كل مرحلة في حياتنا بتبدأ بخطوة** | The cream backpack follows every chapter of her day: school gate, university arch, office entrance, café with laptop. Warm golden light that fits the brown & cream identity. |
 | **مصر كلها حكاية… ورفيق معاك في كل فصل منها** | One backpack, Egypt's landmarks. Follow-cam shots from behind, from the old citadel to the Corniche at sunset (Cairo University, Khan El-Khalili, Al-Azhar). Easy to repeat as a series. |
 | **A journey through Egyptian life, from 1880 to today** | Same traveler, same backpack, across 140 years of Egyptian streets. Dated Arabic captions (1880, 1900, 1940, 1960), ending on "والنهاردة 2026.. رفيق معاك". |
 | **Every detail tells a story** | A close look at the navy backpack: embossed RAFEEQ logo on the flap, brass buckles and leather straps, padded shoulder straps with mesh back panel. |
@@ -276,18 +335,6 @@ This digital marketing project aims to build a strong digital presence for Rafee
 ### 5️⃣ Hager – Paid Media & KPI Analyst
 
 **Questions answered:** How will we reach our audience? How do we measure success?
-
-**Marketing objectives:** build a strong, specialized backpack brand that combines elegance, practicality, and quality for university students and young professionals of both genders.
-
-| Objective | Focus |
-| --- | --- |
-| Awareness | Introduce RAFEEQ and grow social reach |
-| Identity | Elegant, practical, quality backpacks for daily use |
-| Reach | University students and young professionals, both genders |
-| Engagement | Comments, shares, saves, and messages |
-| Trust | Show quality, design, and compartments |
-| Conversion | Turn interest into orders |
-| Loyalty | Repeat purchases and referrals |
 
 **SMART goals (first 3 months)**
 
@@ -307,13 +354,15 @@ This digital marketing project aims to build a strong digital presence for Rafee
 | **Engagement** | Turn viewers into interested followers | Compartments content · Stories polls · DM replies | Engagement Rate · Likes & Comments · Shares & Saves · Profile Visits · DMs |
 | **Conversions** | Turn interest into orders | Sales campaigns · Retargeting · Reviews · Clear price, shipping & returns info | Orders · Conversion Rate · Cost Per Purchase · ROAS · Cart Abandonment |
 
-**Paid ads & targeting**
+**Targeting**
 
 - **Planned audience:** ages 18–35, male & female, Cairo and Giza; interests: fashion, backpacks, university, travel, shopping.
-- **Campaign 1 targeting:** Sheikh Zayed, Zamalek, and New Cairo, ages 21–53; interests: university, bags, fashion, shopping.
-- **Campaign 2 targeting:** Cairo and Giza, ages 21–43; interests: university, college, backpack, leather, bag, shopping, fashion accessories.
+- **Campaign 1:** Sheikh Zayed, Zamalek, and New Cairo, ages 21–53.
+- **Campaign 2:** Cairo and Giza, ages 21–43; interests: university, college, backpack, leather, bag, shopping, fashion accessories.
 
-**Campaign results**
+---
+
+## 📊 Campaign Results
 
 | Metric | Campaign 1 | Campaign 2 | Total |
 | --- | --- | --- | --- |
@@ -327,9 +376,8 @@ This digital marketing project aims to build a strong digital presence for Rafee
 
 **Campaign 1 – Engagement**
 
-- Started with 4 posts to test engagement; 2 weak posts were stopped.
+- Started with 4 posts; 2 weak posts were stopped.
 - Hook Rate 76%, Hold Rate 10.75% – audience retention needs improvement.
-- Second video: 60% Hook Rate, 26.67% Hold Rate, but only 25 plays (small sample).
 - Breakdown: 5 comments · 8 saves · 30 shares · 502 reactions; the video was played 62,142 times and 46,939 watched the first 3 seconds.
 - Most engagement came from Facebook, and **71% from men over 45**, far from Rafeeq's audience.
 
@@ -338,20 +386,16 @@ This digital marketing project aims to build a strong digital presence for Rafee
 - 1,491 profile & page visits and 356 follows; Facebook brought the most visits.
 - Biggest group: women 25–34 (women 76%, men 24%). A visit cost 0.24 EGP for women and 0.40 EGP for men.
 - Video: 3,313 plays, 52% Hook Rate, 12.36% Hold Rate.
-- Ad sets: **Ad Set 1** 981 visits (0.20 EGP/visit, best) · **Ad Set 2** 432 visits (0.46 EGP) · **Ad Set 3** 78 visits (0.36 EGP, sample too small).
+- Best ad set: **Ad Set 1** – 981 visits at 0.20 EGP/visit.
 
 **Page results**
 
 | Channel | Results |
 | --- | --- |
-| **Facebook** | Followers 5 → 346 (**+341**) · 86,527 views · 5,606 engagement · 44,685 3-second views · 16 conversations (93.8% from ads) |
-| **Instagram** | Followers 2 → 26 (**+24**) · 166 profile visits · 112 interactions from 23 accounts · 2,144 views · 81.9% non-followers · 72.9% of views from Reels · top content: 271 views (17 Nov) |
+| **Facebook** | Followers 5 → 346 (**+341**) · 86,527 views · 5,606 engagement · 16 conversations (93.8% from ads) |
+| **Instagram** | Followers 2 → 26 (**+24**) · 166 profile visits · 112 interactions · 2,144 views · 72.9% of views from Reels |
 
-**Email marketing**
-
-- Email: "Rafeeq knocks on the door of collaboration with you" – offers store owners a chance to collaborate on showing backpacks, with a poster of 4 collaboration ways and a "Discover Rafeeq" button linking to the website.
-- Sent to 66, delivered 52 (78.79%) · opens 10 (19.23%) · clicks 1 (CTR 1.92%, click-to-open 10%).
-- Bounces: 4 soft (6.06%), 10 hard (15.15%) · unsubscribes 0 · spam complaints 0.
+**Email marketing:** sent to 66, delivered 52 (78.79%) · opens 10 (19.23%) · clicks 1 (CTR 1.92%) · unsubscribes 0 · spam complaints 0.
 
 **Recommendations / next campaign**
 
@@ -363,33 +407,6 @@ This digital marketing project aims to build a strong digital presence for Rafee
 6. **Platform analysis:** Facebook and Instagram separately, focusing on the stronger one.
 7. **Retargeting:** people who visited the profile and didn't follow.
 8. **Engagement:** test more than one CTA; encourage saves, shares, and comments.
-
-**Conclusion:** Campaign 1 hit the engagement goal at a low cost, but its audience was far from Rafeeq's. Campaign 2 reached the target audience and brought visits and followers. Still to do: turn Instagram visits into followers and improve the video.
-
----
-
-## 📅 Weekly Plan
-
-Fill in the work done each week.
-
-| Week | Dates | What we did | Deliverables | Status |
-| --- | --- | --- | --- | --- |
-| 1 | | | | ⬜ |
-| 2 | | | | ⬜ |
-| 3 | | | | ⬜ |
-| 4 | | | | ⬜ |
-| 5 | | | | ⬜ |
-| 6 | | | | ⬜ |
-
-**Status key:** ⬜ Not started · 🟨 In progress · ✅ Done
-
-**Campaign timeline**
-
-| Date | Activity |
-| --- | --- |
-| 17 Nov 2026 | Most-viewed Instagram content (271 views) |
-| 20–24 Nov 2026 | Campaign 1 – Post Engagement |
-| 24–26 Nov 2026 | Campaign 2 – Profile & Page Visits |
 
 ---
 
@@ -406,16 +423,9 @@ Fill in the work done each week.
 
 ---
 
-## 🚧 Open Items
-
-- [ ] Add the Google Drive link in Official Links
-- [ ] Add images to the Gallery
-- [ ] Fill in the Weekly Plan
-
----
-
 <div align="center">
 
 **Rafeeq – رفيق معاك في كل خطوة**
 
-</div>
+
+
