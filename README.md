@@ -4,11 +4,14 @@
 
 # Rafeeq (رفيق) – Digital Marketing Project
 
-**"رفيق مش مجرد شنطة"** – Rafeeq is not just a bag.
-
-[🌐 Website](YOUR_WEBSITE_LINK) · [📁 All Media (Drive)](YOUR_DRIVE_LINK) · [📘 Facebook](YOUR_FACEBOOK_LINK) · [📸 Instagram](YOUR_INSTAGRAM_LINK) · [🎵 TikTok](YOUR_TIKTOK_LINK)
+### "رفيق معاك في كل خطوة"
 
 </div>
+
+<!-- غيّري الصورة دي بصورة الغلاف بتاعتك (مثلاً صورة الشنطة أو تصميم من الحملة) -->
+<p align="center">
+  <img src="assets/cover.jpg" alt="Rafeeq Cover" width="100%"/>
+</p>
 
 ---
 
@@ -16,10 +19,10 @@
 
 1. [About the Project](#-about-the-project)
 2. [Official Links](#-official-links)
-3. [Team & Roles](#-team--roles)
-4. [Project Breakdown](#-project-breakdown)
-5. [Weekly Plan](#-weekly-plan-12-weeks)
-6. [Media Library](#-media-library)
+3. [Gallery](#-gallery)
+4. [Team & Roles](#-team--roles)
+5. [Project Breakdown](#-project-breakdown)
+6. [Weekly Plan](#-weekly-plan-12-weeks)
 7. [Brand Identity](#-brand-identity)
 8. [Target Audience](#-target-audience)
 9. [Competitors](#-competitors)
@@ -35,6 +38,7 @@ Rafeeq is a bag brand that blends style, practicality, and functionality to meet
 Through this digital marketing project, our goal was to build a strong digital presence for Rafeeq, communicate its identity, and create a meaningful connection between the brand and its target audience.
 
 - **Brand:** Rafeeq (رفيق) – "The Companion"
+- **Slogan:** رفيق معاك في كل خطوة
 - **Category:** Backpacks – Affordable Premium (600–1,500 EGP)
 - **Audience:** Men and women, 18–35, in Egypt
 - **USP:** "Rafeeq: created to be your daily companion – elegant, eye-catching, and practical, living with you every step of the way."
@@ -43,32 +47,44 @@ Through this digital marketing project, our goal was to build a strong digital p
 
 ## 🔗 Official Links
 
-| Item | Link | Status |
-| --- | --- | --- |
-| 🌐 Website | [YOUR_WEBSITE_LINK](YOUR_WEBSITE_LINK) | ⬜ |
-| 🛒 Online Store | [YOUR_STORE_LINK](YOUR_STORE_LINK) | ⬜ |
-| 📁 Google Drive (all media) | [YOUR_DRIVE_LINK](YOUR_DRIVE_LINK) | ⬜ |
-| 📘 Facebook | [YOUR_FACEBOOK_LINK](YOUR_FACEBOOK_LINK) | ⬜ |
-| 📸 Instagram | [YOUR_INSTAGRAM_LINK](YOUR_INSTAGRAM_LINK) | ⬜ |
-| 🎵 TikTok | [YOUR_TIKTOK_LINK](YOUR_TIKTOK_LINK) | ⬜ |
-| 💼 LinkedIn | [YOUR_LINKEDIN_LINK](YOUR_LINKEDIN_LINK) | ⬜ |
-| ▶️ YouTube | [YOUR_YOUTUBE_LINK](YOUR_YOUTUBE_LINK) | ⬜ |
-| 📌 Pinterest | [YOUR_PINTEREST_LINK](YOUR_PINTEREST_LINK) | ⬜ |
-| 💬 WhatsApp | [YOUR_WHATSAPP_LINK](YOUR_WHATSAPP_LINK) | ⬜ |
-| 🎤 Presentation (Slides) | [YOUR_PRESENTATION_LINK](YOUR_PRESENTATION_LINK) | ⬜ |
-| 📊 Meta Ads Reports | [YOUR_ADS_REPORT_LINK](YOUR_ADS_REPORT_LINK) | ⬜ |
+| | |
+| --- | --- |
+| 🌐 **Website** | [YOUR_WEBSITE_LINK]([YOUR_WEBSITE_LINK](https://sites.google.com/view/rafeeq-bags-eg-com/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9?authuser=0)) |
+| 📁 **Google Drive (all media)** | [YOUR_DRIVE_LINK](YOUR_DRIVE_LINK) |
+| 📘 **Facebook** | [YOUR_FACEBOOK_LINK]([YOUR_FACEBOOK_LINK](https://www.facebook.com/share/1JvFXY6oKo/?mibextid=wwXIfr)) |
+| 📸 **Instagram** | [YOUR_INSTAGRAM_LINK]([YOUR_INSTAGRAM_LINK](https://www.instagram.com/rafeeq.bags/)) |
+| 🎵 **TikTok** | [YOUR_TIKTOK_LINK]([YOUR_TIKTOK_LINK](https://www.tiktok.com/@rafeeq.bag)) |
+| 💼 **LinkedIn** | [YOUR_LINKEDIN_LINK]([YOUR_LINKEDIN_LINK](https://www.linkedin.com/in/rafeeq-bags-10253a444?utm_source=share_via&utm_content=profile&utm_medium=member_android)) |
+
+---
+
+## 🖼️ Gallery
+
+<!-- حطي صور الشنط والتصميمات في فولدر assets وغيّري أسماء الملفات هنا -->
+
+<p align="center">
+  <img src="assets/image-1.jpg" width="30%" alt="Rafeeq bag"/>
+  <img src="assets/image-2.jpg" width="30%" alt="Rafeeq design"/>
+  <img src="assets/image-3.jpg" width="30%" alt="Rafeeq campaign"/>
+</p>
+
+<p align="center">
+  <img src="assets/image-4.jpg" width="30%" alt="Rafeeq social post"/>
+  <img src="assets/image-5.jpg" width="30%" alt="Rafeeq reel"/>
+  <img src="assets/image-6.jpg" width="30%" alt="Rafeeq packaging"/>
+</p>
 
 ---
 
 ## 👥 Team & Roles
 
-| Speaker | Role | Slides | Key Topics | Profile |
-| --- | --- | --- | --- | --- |
-| **Ibrahem** | Brand Strategy & Market Lead | 1–9 | Brand Story & Identity · Market Overview · Problem & Opportunity | [LinkedIn](YOUR_IBRAHEM_LINK) |
-| **Esraa** | Audience & Competitor Lead | 10–18 | Target Audience · Customer Journey · Competitor Analysis · SWOT | [LinkedIn](YOUR_ESRAA_LINK) |
-| **Maryam** | Content & Social Planner | 19–27 | Brand Positioning · Content Strategy · Platforms & Calendar | [LinkedIn](YOUR_MARYAM_LINK) |
-| **Loay** | Creative & Community Lead | 28–36 | Visual Identity · Design Samples · Reels & Video Ideas · Captions & Copywriting | [LinkedIn](YOUR_LOAY_LINK) |
-| **Hajer** | Paid Media & KPI Analyst | 37–45 | Meta Ads Strategy · Targeting & Budget · KPIs & Results | [LinkedIn](YOUR_HAJER_LINK) |
+| Speaker | Role | Slides | Key Topics |
+| --- | --- | --- | --- |
+| **Ibrahem** | Brand Strategy & Market Lead | 1–9 | Brand Story & Identity · Market Overview · Problem & Opportunity |
+| **Esraa** | Audience & Competitor Lead | 10–18 | Target Audience · Customer Journey · Competitor Analysis · SWOT |
+| **Maryam** | Content & Social Planner | 19–27 | Brand Positioning · Content Strategy · Platforms & Calendar |
+| **Loay** | Creative & Community Lead | 28–36 | Visual Identity · Design Samples · Reels & Video Ideas · Captions & Copywriting |
+| **Hajer** | Paid Media & KPI Analyst | 37–45 | Meta Ads Strategy · Targeting & Budget · KPIs & Results |
 
 ---
 
@@ -76,71 +92,71 @@ Through this digital marketing project, our goal was to build a strong digital p
 
 ### 1. Brand Strategy & Market – Ibrahem (Slides 1–9)
 
-| Slide | Topic | Details | Link |
-| --- | --- | --- | --- |
-| 1 | About Rafeeq | Brand summary and project goal | [View](YOUR_LINK) |
-| 2 | Team & Roles | The five speakers and their slides | [View](YOUR_LINK) |
-| 3 | Brand Identity | Name, slogan, "Companion" concept | [View](YOUR_LINK) |
-| 4 | Market Overview | $1.265B (2025) → $1.866B (2031), CAGR ~6.69% | [View](YOUR_LINK) |
-| 5 | Most Demanded Bags | Backpacks are the most direct opportunity | [View](YOUR_LINK) |
-| 6 | Price Segments | Budget → Luxury; Affordable Premium positioning | [View](YOUR_LINK) |
-| 7 | Online Buying Behavior | Online share, reviews, COD, cart abandonment 87.5–88% | [View](YOUR_LINK) |
-| 8 | Lifestyle & Fashion Trends | Convertible bags, Quiet Luxury, smart storage | [View](YOUR_LINK) |
-| 9 | Problem & Opportunity | Style vs. durability gap and Rafeeq's position | [View](YOUR_LINK) |
+| Slide | Topic | Details |
+| --- | --- | --- |
+| 1 | About Rafeeq | Brand summary and project goal |
+| 2 | Team & Roles | The five speakers and their slides |
+| 3 | Brand Identity | Name, slogan, "Companion" concept |
+| 4 | Market Overview | $1.265B (2025) → $1.866B (2031), CAGR ~6.69% |
+| 5 | Most Demanded Bags | Backpacks are the most direct opportunity |
+| 6 | Price Segments | Budget → Luxury; Affordable Premium positioning |
+| 7 | Online Buying Behavior | Online share, reviews, COD, cart abandonment 87.5–88% |
+| 8 | Lifestyle & Fashion Trends | Convertible bags, Quiet Luxury, smart storage |
+| 9 | Problem & Opportunity | Style vs. durability gap and Rafeeq's position |
 
 ### 2. Audience & Competitors – Esraa (Slides 10–18)
 
-| Slide | Topic | Details | Link |
-| --- | --- | --- | --- |
-| 10 | Target Audience | Primary audience, gender, geography, core insight | [View](YOUR_LINK) |
-| 11 | Demographics & Psychographics | Income, occupation, lifestyle, values | [View](YOUR_LINK) |
-| 12 | Audience Behavior | Where they buy, how they discover, decision factors | [View](YOUR_LINK) |
-| 13 | Buyer Personas | Omar, Sama, Youssef, Mai | [View](YOUR_LINK) |
-| 14 | Customer Journey (1/2) | Awareness · Consideration · Purchase | [View](YOUR_LINK) |
-| 15 | Customer Journey (2/2) | Experience · Loyalty | [View](YOUR_LINK) |
-| 16 | Competitor Overview | 7 competitors matrix | [View](YOUR_LINK) |
-| 17 | Competitor Details | Products, audience, USP, digital presence | [View](YOUR_LINK) |
-| 18 | Market Gaps & Sweet Spot | Gaps and Accessible Premium positioning | [View](YOUR_LINK) |
+| Slide | Topic | Details |
+| --- | --- | --- |
+| 10 | Target Audience | Primary audience, gender, geography, core insight |
+| 11 | Demographics & Psychographics | Income, occupation, lifestyle, values |
+| 12 | Audience Behavior | Where they buy, how they discover, decision factors |
+| 13 | Buyer Personas | Omar, Sama, Youssef, Mai |
+| 14 | Customer Journey (1/2) | Awareness · Consideration · Purchase |
+| 15 | Customer Journey (2/2) | Experience · Loyalty |
+| 16 | Competitor Overview | 7 competitors matrix |
+| 17 | Competitor Details | Products, audience, USP, digital presence |
+| 18 | Market Gaps & Sweet Spot | Gaps and Accessible Premium positioning |
 
 ### 3. Content & Social – Maryam (Slides 19–27)
 
-| Slide | Topic | Details | Link |
-| --- | --- | --- | --- |
-| 19 | Core Value & USP | Positioning and USP statement | [View](YOUR_LINK) |
-| 20 | Brand Personality | The Companion · Stylish & Reliable | [View](YOUR_LINK) |
-| 21 | Tone of Voice | Egyptian colloquial; girls vs. young men | [View](YOUR_LINK) |
-| 22 | Marketing Messages | Style & Utility · Companion Concept · Premium Quality | [View](YOUR_LINK) |
-| 23 | Content Strategy: Awareness | Reels, TikTok, micro-influencers | [View](YOUR_LINK) |
-| 24 | Content Strategy: Engagement & Conversions | Stories polls, retargeting, reviews | [View](YOUR_LINK) |
-| 25 | Platforms | Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn | [View](YOUR_LINK) |
-| 26 | Content Calendar: 3-Month Plan | Month-by-month focus | [View](YOUR_LINK) |
-| 27 | Timeline of Objectives | Goals by month | [View](YOUR_LINK) |
+| Slide | Topic | Details |
+| --- | --- | --- |
+| 19 | Core Value & USP | Positioning and USP statement |
+| 20 | Brand Personality | The Companion · Stylish & Reliable |
+| 21 | Tone of Voice | Egyptian colloquial; girls vs. young men |
+| 22 | Marketing Messages | Style & Utility · Companion Concept · Premium Quality |
+| 23 | Content Strategy: Awareness | Reels, TikTok, micro-influencers |
+| 24 | Content Strategy: Engagement & Conversions | Stories polls, retargeting, reviews |
+| 25 | Platforms | Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn |
+| 26 | Content Calendar: 3-Month Plan | Month-by-month focus |
+| 27 | Timeline of Objectives | Goals by month |
 
 ### 4. Creative & Community – Loay (Slides 28–36)
 
-| Slide | Topic | Details | Link |
-| --- | --- | --- | --- |
-| 28 | Logo & Colors | Logo meaning and color palette | [View](YOUR_LINK) |
-| 29 | Visual Direction | Earthy luxury / retro, Quiet Luxury | [View](YOUR_LINK) |
-| 30 | Design Samples | Post and story designs | [View](YOUR_LINK) |
-| 31 | Reels & Video Ideas | Reels ad, uses, compartments, unboxing | [View](YOUR_LINK) |
-| 32 | Captions: Social Post | Instagram / Facebook caption | [View](YOUR_LINK) |
-| 33 | Captions: Direct Sales Ad | Sales copy | [View](YOUR_LINK) |
-| 34–36 | Additional creative work | To be added | [View](YOUR_LINK) |
+| Slide | Topic | Details |
+| --- | --- | --- |
+| 28 | Logo & Colors | Logo meaning and color palette |
+| 29 | Visual Direction | Earthy luxury / retro, Quiet Luxury |
+| 30 | Design Samples | Post and story designs |
+| 31 | Reels & Video Ideas | Reels ad, uses, compartments, unboxing |
+| 32 | Captions: Social Post | Instagram / Facebook caption |
+| 33 | Captions: Direct Sales Ad | Sales copy |
+| 34–36 | Additional creative work | To be added |
 
 ### 5. Paid Media & KPIs – Hajer (Slides 37–45)
 
-| Slide | Topic | Details | Link |
-| --- | --- | --- | --- |
-| 37 | Marketing Objectives | 7 objectives | [View](YOUR_LINK) |
-| 38 | SMART Goals | First 3 months targets | [View](YOUR_LINK) |
-| 39 | KPIs by Goal | Metrics per goal | [View](YOUR_LINK) |
-| 40 | Targeting | Age, location, audience, platforms, retargeting | [View](YOUR_LINK) |
-| 41 | Funnel Stage 1: Awareness | Goal, ads, KPIs | [View](YOUR_LINK) |
-| 42 | Funnel Stage 2: Engagement | Goal, ads, KPIs | [View](YOUR_LINK) |
-| 43 | Funnel Stage 3: Conversions | Goal, ads, KPIs | [View](YOUR_LINK) |
-| 44 | Budget | Advertising budget | [View](YOUR_LINK) |
-| 45 | Results & Measurement | Monitoring and improvement | [View](YOUR_LINK) |
+| Slide | Topic | Details |
+| --- | --- | --- |
+| 37 | Marketing Objectives | 7 objectives |
+| 38 | SMART Goals | First 3 months targets |
+| 39 | KPIs by Goal | Metrics per goal |
+| 40 | Targeting | Age, location, audience, platforms, retargeting |
+| 41 | Funnel Stage 1: Awareness | Goal, ads, KPIs |
+| 42 | Funnel Stage 2: Engagement | Goal, ads, KPIs |
+| 43 | Funnel Stage 3: Conversions | Goal, ads, KPIs |
+| 44 | Budget | Advertising budget |
+| 45 | Results & Measurement | Monitoring and improvement |
 
 ---
 
@@ -148,20 +164,20 @@ Through this digital marketing project, our goal was to build a strong digital p
 
 The plan follows the 3-month strategy: Awareness & Introduction → Engagement & Consideration → Conversion & Loyalty. Fill in the work done each week.
 
-| Week | Phase | What we did | Deliverables | Status | Link |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ | [View](YOUR_WEEK1_LINK) |
-| 2 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ | [View](YOUR_WEEK2_LINK) |
-| 3 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ | [View](YOUR_WEEK3_LINK) |
-| 4 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ | [View](YOUR_WEEK4_LINK) |
-| 5 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ | [View](YOUR_WEEK5_LINK) |
-| 6 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ | [View](YOUR_WEEK6_LINK) |
-| 7 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ | [View](YOUR_WEEK7_LINK) |
-| 8 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ | [View](YOUR_WEEK8_LINK) |
-| 9 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ | [View](YOUR_WEEK9_LINK) |
-| 10 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ | [View](YOUR_WEEK10_LINK) |
-| 11 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ | [View](YOUR_WEEK11_LINK) |
-| 12 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ | [View](YOUR_WEEK12_LINK) |
+| Week | Phase | What we did | Deliverables | Status |
+| --- | --- | --- | --- | --- |
+| 1 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ |
+| 2 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ |
+| 3 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ |
+| 4 | 🟢 Month 1 – Awareness & Introduction | | | ⬜ |
+| 5 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ |
+| 6 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ |
+| 7 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ |
+| 8 | 🟡 Month 2 – Engagement & Consideration | | | ⬜ |
+| 9 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ |
+| 10 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ |
+| 11 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ |
+| 12 | 🔵 Month 3 – Conversion & Loyalty | | | ⬜ |
 
 **Status key:** ⬜ Not started · 🟨 In progress · ✅ Done
 
@@ -180,17 +196,120 @@ The plan follows the 3-month strategy: Awareness & Introduction → Engagement &
 
 ---
 
-## 🎞️ Media Library
+## 🎨 Brand Identity
 
-All media is stored on Google Drive: **[📁 Open the Drive folder](YOUR_DRIVE_LINK)**
+- **Logo:** a backpack with a capital **R** and a bird in flight inside it, above the Arabic wordmark "رَفِيق" in calligraphy.
+- **Meaning:** the bag shows the category, the R carries the brand name, and the bird stands for companionship, freedom, and the journey.
+- **Slogan:** رفيق معاك في كل خطوة
+- **Direction:** earthy luxury / retro, bilingual Arabic + Latin.
 
-| Category | Content | Drive Folder |
+| Color | Meaning |
+| --- | --- |
+| Petrol / Teal | Trust and durability |
+| Saddle Brown | Leather and quality |
+| Golden Ochre | Warmth and premium feel |
+| Cream | Simplicity |
+
+**Tone of voice:** refined Egyptian colloquial – warm, confident, simple, like an advising friend.
+
+**Key words:** "معاك في كل خطوة" · "تفاصيل متقنة" · "تقفيل يعيش" · "العقد المثالي بين الشكل والمضمون"
+
+### Marketing Messages
+
+| Angle | Message |
+| --- | --- |
+| Style & Utility | No need to settle for elegance only – Rafeeq combines eye-catching chic with practicality and quality that last from morning to night. |
+| Companion Concept | For every journey and every step, Rafeeq is with you – not just a bag, your day's companion. |
+| Premium Quality | Precise details, amazing finishing, a material that lives with you – invest in the bag that suits your lifestyle. |
+
+---
+
+## 🎯 Target Audience
+
+- **Primary:** men and women, 18–35 – students, fresh graduates, young professionals, travelers, fashion + functionality lovers.
+- **Location:** Egypt – Cairo, Giza, and Alexandria.
+- **Income:** middle to upper-middle.
+- **Platforms:** Instagram, Facebook, TikTok (primary); YouTube, Pinterest (secondary); LinkedIn for professionals.
+- **Core insight:** "I want a bag that looks good, works for my everyday needs, and stays with me through different moments of my life."
+
+### Buyer Personas
+
+| Persona | Age | Role | Needs | Objections | Platforms |
+| --- | --- | --- | --- | --- | --- |
+| Omar | 19 | University Student | Space, comfort, durability | Material, size, price | Instagram, TikTok, Facebook |
+| Sama | 18 | University Student | Style, organization, comfort, good price | Price, material, space | Instagram, TikTok, Facebook |
+| Youssef | 25 | Junior Accountant | Professional, functional, durable | Comfort, leather quality, price | Facebook, Instagram, LinkedIn |
+| Mai | 25 | Marketing Specialist | Style, functionality, versatility | Material, space, price | Instagram, TikTok, Facebook, LinkedIn |
+
+### Customer Journey
+
+| Stage | Touchpoints | Need | Possible Problem |
+| --- | --- | --- | --- |
+| Awareness | Paid ads, Reels, creators | Elegant, practical leather bag | Hard to judge leather quality from images |
+| Consideration | Product pages, highlights, customer service | Space, laptop protection, reviews | Size/color doubts, price hesitation |
+| Purchase | Checkout, payment gateway, WhatsApp/email | Easy checkout, COD/cards/e-wallet, clear returns | Complex steps, unexpected shipping cost |
+| Experience | Premium packaging, thank-you card, care card | Same quality as the photos, fast shipping | Late shipping, defect, leather smell |
+| Loyalty | Survey, points/discounts, New Collection | Feeling valued, after-sales service | Being ignored after purchase |
+
+---
+
+## 🥊 Competitors
+
+| Brand | Price (EGP) | Type | USP |
+| --- | --- | --- | --- |
+| Naseg | 700–1,700 | Strong (#1) | Storytelling, customer involvement, spare parts |
+| Rahala | 700–3,400 | Strong (#2) | Laptop protection, waterproof, USB, luxury |
+| Trix Egy | 1,000–1,700 | Direct | Mid-quality leather, real warranty |
+| Bange Egypt | 600–1,100 | Startup | Modern look, durability, electronics protection |
+| Active Abu Alaa | 600–1,700 | Mass-market | Sporty design, long experience, wide spread |
+| Mintra | 350–850 | Economic | Economic materials, mid-range price |
+| Hexa Sportswear | 600–1,000 | Secondary (sports) | Full athlete needs |
+
+**The Sweet Spot:** Accessible Premium (600–1,500 EGP) = leather luxury details (Trix) + gear protection (Rahala) + emotional story (Naseg), with a 6-month warranty and Premium Unboxing.
+
+---
+
+## 📈 Marketing Goals & KPIs
+
+Targets for the first 3 months. Fill in the **Actual** column as results come in.
+
+| Goal | Target | KPIs | Actual |
+| --- | --- | --- | --- |
+| Brand Awareness | Reach 100,000 people | Reach, Impressions, Video Views, Brand Mentions | |
+| Social Media Growth | 2,000 followers (Instagram + Facebook) | Followers Growth Rate, New Followers | |
+| Engagement | Engagement rate ≥ 5% | Engagement Rate, Likes, Comments, Shares, Saves | |
+| Website Traffic | 3,000 visits | Website Visits, Link Clicks, CTR, Landing Page Views | |
+| Leads Generation | 300 inquiry messages | Number of Messages, Cost Per Lead, Qualified Leads | |
+| Sales Conversion | 50 purchases | Orders, Conversion Rate, Cost Per Purchase, ROAS | |
+| Customer Loyalty | 10 positive reviews | Reviews, Repeat Purchase Rate, Referral Rate | |
+
+> These figures are proposed targets, adjustable by ad budget and actual performance.
+
+### Marketing Funnel
+
+| Stage | Goal | KPIs |
 | --- | --- | --- |
-| Logo & Identity | Logo versions, colors, fonts | [Open](YOUR_LOGO_FOLDER_LINK) |
-| Social Media Designs | Posts, stories, covers | [Open](YOUR_DESIGNS_FOLDER_LINK) |
-| Reels & Videos | Reels, TikTok, video ads | [Open](YOUR_VIDEOS_FOLDER_LINK) |
-| Product Photos | Bag photos and unboxing | [Open](YOUR_PHOTOS_FOLDER_LINK) |
-| Captions & Copywriting | Captions and ad copy | [Open](YOUR_COPY_FOLDER_LINK) |
-| Ads (Meta) | Ad creatives and reports | [Open](YOUR_ADS_FOLDER_LINK) |
-| Presentation | Slides and PDF | [Open](YOUR_PRESENTATION_FOLDER_LINK) |
-| Research | Market research, competitor analysis | [Open](YOUR_RESEARCH_FOLDER_LINK) |
+| Awareness | Introduce Rafeeq, grow reach, build a distinctive image | Reach, Impressions, Video Views, CPM, Brand Mentions |
+| Engagement | Turn viewers into interested people; raise interaction and trust | Engagement Rate, Likes & Comments, Shares & Saves, Profile Visits, Direct Messages |
+| Conversions | Turn interest into orders and a return on marketing | Orders, Conversion Rate, Cost Per Purchase, ROAS, Cart Abandonment Rate |
+
+**Advertising budget:** _to be added_
+
+---
+
+## 🚧 Open Items
+
+- [ ] SWOT analysis
+- [ ] Design samples and additional creative work
+- [ ] Advertising budget
+- [ ] Add the links in the Official Links section
+- [ ] Add images to the Gallery
+- [ ] Fill in the weekly plan
+
+---
+
+<div align="center">
+
+**Rafeeq – رفيق معاك في كل خطوة**
+
+</div>
