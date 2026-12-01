@@ -49,12 +49,12 @@ Through this digital marketing project, our goal was to build a strong digital p
 
 | | |
 | --- | --- |
-| 🌐 **Website** | [YOUR_WEBSITE_LINK]([https://sites.google.com/view/rafeeq-bags-eg-com/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9?authuser=0)](https://sites.google.com/view/rafeeq-bags-eg-com/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9?authuser=0)) |
+| 🌐 **Website** | ([https://sites.google.com/view/rafeeq-bags-eg-com/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9?authuser=0)]
 | 📁 **Google Drive (all media)** | [YOUR_DRIVE_LINK](YOUR_DRIVE_LINK) |
-| 📘 **Facebook** | [YOUR_FACEBOOK_LINK]([YOUR_FACEBOOK_LINK](https://www.facebook.com/share/1JvFXY6oKo/?mibextid=wwXIfr)) |
-| 📸 **Instagram** | [YOUR_INSTAGRAM_LINK]([YOUR_INSTAGRAM_LINK](https://www.instagram.com/rafeeq.bags/)) |
-| 🎵 **TikTok** | [YOUR_TIKTOK_LINK]([YOUR_TIKTOK_LINK](https://www.tiktok.com/@rafeeq.bag)) |
-| 💼 **LinkedIn** | [YOUR_LINKEDIN_LINK]([YOUR_LINKEDIN_LINK](https://www.linkedin.com/in/rafeeq-bags-10253a444?utm_source=share_via&utm_content=profile&utm_medium=member_android)) |
+| 📘 **Facebook** | [[https://www.facebook.com/share/1JvFXY6oKo/?mibextid=wwXIfr]
+| 📸 **Instagram** | [https://www.instagram.com/rafeeq.bags/]|
+| 🎵 **TikTok** | [https://www.tiktok.com/@rafeeq.bag] |
+| 💼 **LinkedIn** | [https://www.linkedin.com/in/rafeeq-bags-10253a444?utm_source=share_via&utm_content=profile&utm_medium=member_android]
 
 ---
 
