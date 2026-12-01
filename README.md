@@ -27,6 +27,7 @@
 | 📸 **Instagram** | [@rafeeq.bags](https://www.instagram.com/rafeeq.bags/) |
 | 🎵 **TikTok** | [@rafeeq.bag](https://www.tiktok.com/@rafeeq.bag) |
 | ▶️ **YouTube** | [@Rafeeq-bags](https://www.youtube.com/@Rafeeq-bags) |
+| 📧 **Email** | [rafeeq.bag.eg@gmail.com](mailto:rafeeq.bag.eg@gmail.com) |
 | 💼 **LinkedIn** | [Rafeeq on LinkedIn](https://www.linkedin.com/in/rafeeq-bags-10253a444) |
 
 ---
@@ -108,11 +109,12 @@ https://github.com/user-attachments/assets/7cbbe000-1d6e-469e-8896-df241ba09f03
 
 https://github.com/user-attachments/assets/8195083a-ea54-40b6-b5d1-7204a66bf83e 
 
+https://github.com/user-attachments/assets/0bc17b5a-0434-41e0-be8f-822db7ac242c
 
 https://github.com/user-attachments/assets/dc58d6a1-2658-4965-b48a-d006e266d2a3
 
 
-https://github.com/user-attachments/assets/0bc17b5a-0434-41e0-be8f-822db7ac242c
+
 
 
 
