@@ -22,7 +22,7 @@
 | --- | --- |
 | 🎤 **Presentation (Canva)** | [canva.link/9tan485suy4esbl](https://canva.link/9tan485suy4esbl) |
 | 🌐 **Website** | [Rafeeq Website](https://sites.google.com/view/rafeeq-bags-eg-com) |
-| 📁 **Google Drive (all media)** | [YOUR_DRIVE_LINK](YOUR_DRIVE_LINK) |
+| 📁 **Google Drive (all media)** | [Rafeeq Media Folder](https://drive.google.com/drive/folders/1FzW7QXHXCwwUXMzwN6qPGXbRLaaXzlUO?usp=drive_link) |
 | 📘 **Facebook** | [Rafeeq on Facebook](https://www.facebook.com/share/1JvFXY6oKo/) |
 | 📸 **Instagram** | [@rafeeq.bags](https://www.instagram.com/rafeeq.bags/) |
 | 🎵 **TikTok** | [@rafeeq.bag](https://www.tiktok.com/@rafeeq.bag) |
@@ -36,9 +36,13 @@
 
 **Team Leader:** [Maryam Ibrahem Hanfy Ibrahem]
 [Ibrahem Mohamed Ibrahem Farag]
+
 [Loay Osama Ahmed Mahmoud]
+
 [Esraa Abdelkarim Awad Abdelkarim]
+
 [Hager Hesham Abd elasiz Mohamed]
+
 
 | Member | Role |
 | --- | --- |
